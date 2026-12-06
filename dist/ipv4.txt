@@ -1,5 +1,5 @@
 # Threat IP Intelligence IPv4 v1
-# Data generated at: 2026-12-05T11:56:58+00:00
+# Data generated at: 2026-12-06T11:53:32+00:00
 # Source credit: © Spamhaus Project; source refreshed on the published date
 # Details, rights and source hashes: manifest.json
 1.10.16.0/20
@@ -45,6 +45,7 @@
 23.147.156.0/24
 23.147.164.0/24
 23.148.144.0/24
+23.148.146.0/24
 23.164.152.0/24
 23.164.153.0/24
 23.172.112.0/24
