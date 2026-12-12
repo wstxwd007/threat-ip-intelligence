@@ -21,7 +21,7 @@
     "single_ip_entries": 0,
     "unique_ipv4_addresses": 15120896
   },
-  "candidate_sha256": "de4e98c6c1cfc26ab0ca1c26d93dcad6a9a833fbb6c565fd347b42edf4567bba",
+  "candidate_sha256": "ba7929a4f3d98fd3c43f4d57d4122873c58e498c2c28444391b3169ad2c36661",
   "changes": {
     "added_coverage_ratio": 0.0,
     "exact_entries_added": 0,
@@ -32,7 +32,7 @@
     "removed_coverage_ratio": 0.0
   },
   "decision": "PASS",
-  "generated_at": "2026-12-11T19:33:10+00:00",
+  "generated_at": "2026-12-12T18:12:22+00:00",
   "note": "coverage size is not false-positive rate; never infer malicious hosts from covered IP count",
   "old": {
     "entry_count": 1756,
@@ -56,7 +56,7 @@
     "single_ip_entries": 0,
     "unique_ipv4_addresses": 15120896
   },
-  "old_sha256": "e29915dcec7d4eaa98a32b5f98f33c9ae7d3cccc9dc5b753996ddbe5bdb4f4ce",
+  "old_sha256": "de4e98c6c1cfc26ab0ca1c26d93dcad6a9a833fbb6c565fd347b42edf4567bba",
   "review_reasons": [],
   "schema": 1,
   "version": "0.1.3"
