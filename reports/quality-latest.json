@@ -1,6 +1,6 @@
 {
   "candidate": {
-    "entry_count": 1756,
+    "entry_count": 1755,
     "large_cidr_address_sum_not_deduplicated": 11862016,
     "large_cidr_entries": 126,
     "large_prefix_threshold": "/16",
@@ -16,23 +16,23 @@
       "/21": 84,
       "/22": 351,
       "/23": 147,
-      "/24": 791
+      "/24": 790
     },
     "single_ip_entries": 0,
-    "unique_ipv4_addresses": 15120896
+    "unique_ipv4_addresses": 15120640
   },
-  "candidate_sha256": "8b0b661eb42a17d5b865bed9eb2b9e7fd1805c5e62199852a9536a581af10fcf",
+  "candidate_sha256": "4c2e0205ed3fa4bdd70724d24580006a2bc72f89355dbf5273a911720ebee8d8",
   "changes": {
     "added_coverage_ratio": 0.0,
     "exact_entries_added": 0,
-    "exact_entries_removed": 0,
+    "exact_entries_removed": 1,
     "ipv4_addresses_added_to_coverage": 0,
-    "ipv4_addresses_removed_from_coverage": 0,
+    "ipv4_addresses_removed_from_coverage": 256,
     "new_large_cidr_entries": 0,
-    "removed_coverage_ratio": 0.0
+    "removed_coverage_ratio": 1.693e-05
   },
   "decision": "PASS",
-  "generated_at": "2026-12-13T17:42:12+00:00",
+  "generated_at": "2026-12-14T19:14:14+00:00",
   "note": "coverage size is not false-positive rate; never infer malicious hosts from covered IP count",
   "old": {
     "entry_count": 1756,
@@ -56,7 +56,7 @@
     "single_ip_entries": 0,
     "unique_ipv4_addresses": 15120896
   },
-  "old_sha256": "ba7929a4f3d98fd3c43f4d57d4122873c58e498c2c28444391b3169ad2c36661",
+  "old_sha256": "8b0b661eb42a17d5b865bed9eb2b9e7fd1805c5e62199852a9536a581af10fcf",
   "review_reasons": [],
   "schema": 1,
   "version": "0.1.3"
