@@ -1,5 +1,40 @@
 {
   "candidate": {
+    "entry_count": 1751,
+    "large_cidr_address_sum_not_deduplicated": 11862016,
+    "large_cidr_entries": 126,
+    "large_prefix_threshold": "/16",
+    "prefix_histogram": {
+      "/12": 3,
+      "/14": 2,
+      "/15": 4,
+      "/16": 117,
+      "/17": 22,
+      "/18": 48,
+      "/19": 72,
+      "/20": 115,
+      "/21": 84,
+      "/22": 349,
+      "/23": 146,
+      "/24": 789
+    },
+    "single_ip_entries": 0,
+    "unique_ipv4_addresses": 15117824
+  },
+  "candidate_sha256": "f8d07d4fb4d877462d89843b124ca4d7ce3e260eda3f9de5a6ff4f0a0c3db8ab",
+  "changes": {
+    "added_coverage_ratio": 0.0,
+    "exact_entries_added": 0,
+    "exact_entries_removed": 4,
+    "ipv4_addresses_added_to_coverage": 0,
+    "ipv4_addresses_removed_from_coverage": 2816,
+    "new_large_cidr_entries": 0,
+    "removed_coverage_ratio": 0.00018624
+  },
+  "decision": "PASS",
+  "generated_at": "2026-12-15T23:05:18+00:00",
+  "note": "coverage size is not false-positive rate; never infer malicious hosts from covered IP count",
+  "old": {
     "entry_count": 1755,
     "large_cidr_address_sum_not_deduplicated": 11862016,
     "large_cidr_entries": 126,
@@ -21,42 +56,7 @@
     "single_ip_entries": 0,
     "unique_ipv4_addresses": 15120640
   },
-  "candidate_sha256": "4c2e0205ed3fa4bdd70724d24580006a2bc72f89355dbf5273a911720ebee8d8",
-  "changes": {
-    "added_coverage_ratio": 0.0,
-    "exact_entries_added": 0,
-    "exact_entries_removed": 1,
-    "ipv4_addresses_added_to_coverage": 0,
-    "ipv4_addresses_removed_from_coverage": 256,
-    "new_large_cidr_entries": 0,
-    "removed_coverage_ratio": 1.693e-05
-  },
-  "decision": "PASS",
-  "generated_at": "2026-12-14T19:14:14+00:00",
-  "note": "coverage size is not false-positive rate; never infer malicious hosts from covered IP count",
-  "old": {
-    "entry_count": 1756,
-    "large_cidr_address_sum_not_deduplicated": 11862016,
-    "large_cidr_entries": 126,
-    "large_prefix_threshold": "/16",
-    "prefix_histogram": {
-      "/12": 3,
-      "/14": 2,
-      "/15": 4,
-      "/16": 117,
-      "/17": 22,
-      "/18": 48,
-      "/19": 72,
-      "/20": 115,
-      "/21": 84,
-      "/22": 351,
-      "/23": 147,
-      "/24": 791
-    },
-    "single_ip_entries": 0,
-    "unique_ipv4_addresses": 15120896
-  },
-  "old_sha256": "8b0b661eb42a17d5b865bed9eb2b9e7fd1805c5e62199852a9536a581af10fcf",
+  "old_sha256": "4c2e0205ed3fa4bdd70724d24580006a2bc72f89355dbf5273a911720ebee8d8",
   "review_reasons": [],
   "schema": 1,
   "version": "0.1.3"

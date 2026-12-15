@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T19:14:14+00:00",
-  "ipv4_count": 1755,
+  "generated_at": "2026-12-15T23:05:18+00:00",
+  "ipv4_count": 1751,
   "ipv4_file": "ipv4.txt",
-  "ipv4_sha256": "4c2e0205ed3fa4bdd70724d24580006a2bc72f89355dbf5273a911720ebee8d8",
+  "ipv4_sha256": "f8d07d4fb4d877462d89843b124ca4d7ce3e260eda3f9de5a6ff4f0a0c3db8ab",
   "policy": "exact-set-no-expansion; private/special ranges excluded",
   "project": "threat-ip-intelligence",
   "schema": 1,
@@ -12,10 +12,10 @@
       "homepage": "https://www.spamhaus.org/blocklists/do-not-route-or-peer/",
       "license": "Spamhaus DROP fair use; retain Spamhaus Project credit, date and copyright",
       "name": "Spamhaus DROP IPv4",
-      "raw_count": 1756,
+      "raw_count": 1752,
       "rejected_count": 0,
-      "sha256_source": "9d353d84805b349c8cefc65f7fcd24832c181686b7e8b4fe5ff6ff8f8faab0ee",
-      "valid_count": 1755
+      "sha256_source": "5110bfb44ed858f189f298c870d79d20c40844f117f7c32643e884a2878f4101",
+      "valid_count": 1751
     }
   ]
 }
