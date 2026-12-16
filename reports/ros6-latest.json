@@ -1,30 +1,30 @@
 {
   "comparison": {
-    "additional_ipv4_addresses_from_ros6": 41365,
-    "additional_ipv4_addresses_from_spamhaus": 15118586,
-    "combined_unique_ipv4_addresses": 15162005,
+    "additional_ipv4_addresses_from_ros6": 41369,
+    "additional_ipv4_addresses_from_spamhaus": 15115774,
+    "combined_unique_ipv4_addresses": 15159193,
     "exact_same_entries": 0,
-    "overlap_ipv4_addresses": 2054,
+    "overlap_ipv4_addresses": 2050,
     "ros6_cidr_entries": 1189,
-    "ros6_entries_fully_covered_by_spamhaus": 1580,
+    "ros6_entries_fully_covered_by_spamhaus": 1576,
     "ros6_entry_count": 30622,
     "ros6_ipv4_addresses_covered": 43419,
     "ros6_single_ip_entries": 29433,
-    "spamhaus_cidr_entries": 1755,
+    "spamhaus_cidr_entries": 1751,
     "spamhaus_entries_fully_covered_by_ros6": 0,
-    "spamhaus_entry_count": 1755,
-    "spamhaus_ipv4_addresses_covered": 15120640,
+    "spamhaus_entry_count": 1751,
+    "spamhaus_ipv4_addresses_covered": 15117824,
     "spamhaus_single_ip_entries": 0
   },
-  "generated_at": "2026-12-15T22:12:25+00:00",
+  "generated_at": "2026-12-16T13:46:03+00:00",
   "inputs": {
     "ros6_duplicate_rows": 0,
     "ros6_raw_count": 30622,
     "ros6_rejected_count": 0,
     "ros6_sha256": "b083dfcf9caeac56e21f9cb0c3c44e3b088de27c7c799da5151a46ebd81c31fe",
     "ros6_source": "ros6.com scaners.netbsd",
-    "spamhaus_ipv4_sha256": "4c2e0205ed3fa4bdd70724d24580006a2bc72f89355dbf5273a911720ebee8d8",
-    "spamhaus_published_at": "2026-12-14T19:14:14+00:00"
+    "spamhaus_ipv4_sha256": "f8d07d4fb4d877462d89843b124ca4d7ce3e260eda3f9de5a6ff4f0a0c3db8ab",
+    "spamhaus_published_at": "2026-12-15T23:05:18+00:00"
   },
   "mode": "AUDIT_ONLY_NO_PUBLIC_ROS6_IPS",
   "notes": [
