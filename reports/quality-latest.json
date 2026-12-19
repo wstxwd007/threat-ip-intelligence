@@ -21,21 +21,21 @@
     "single_ip_entries": 0,
     "unique_ipv4_addresses": 15122176
   },
-  "candidate_sha256": "04ca8da1415c297b07f310b8b91338f9a21be567795a56a58fbe6b2d98ea64fb",
+  "candidate_sha256": "4769f16bef9a657adfbe91c25df7c8d515986192d1741cef498bbf562285af70",
   "changes": {
-    "added_coverage_ratio": 0.00028787,
-    "exact_entries_added": 11,
+    "added_coverage_ratio": 0.0,
+    "exact_entries_added": 0,
     "exact_entries_removed": 0,
-    "ipv4_addresses_added_to_coverage": 4352,
+    "ipv4_addresses_added_to_coverage": 0,
     "ipv4_addresses_removed_from_coverage": 0,
     "new_large_cidr_entries": 0,
     "removed_coverage_ratio": 0.0
   },
   "decision": "PASS",
-  "generated_at": "2026-12-18T09:35:40+00:00",
+  "generated_at": "2026-12-19T09:12:35+00:00",
   "note": "coverage size is not false-positive rate; never infer malicious hosts from covered IP count",
   "old": {
-    "entry_count": 1751,
+    "entry_count": 1762,
     "large_cidr_address_sum_not_deduplicated": 11862016,
     "large_cidr_entries": 126,
     "large_prefix_threshold": "/16",
@@ -49,14 +49,14 @@
       "/19": 72,
       "/20": 115,
       "/21": 84,
-      "/22": 349,
-      "/23": 146,
-      "/24": 789
+      "/22": 350,
+      "/23": 149,
+      "/24": 796
     },
     "single_ip_entries": 0,
-    "unique_ipv4_addresses": 15117824
+    "unique_ipv4_addresses": 15122176
   },
-  "old_sha256": "fc5c3e28f913340bb909dc663b6dd88fa7c5238d3a0094648f29946ae7b7598d",
+  "old_sha256": "04ca8da1415c297b07f310b8b91338f9a21be567795a56a58fbe6b2d98ea64fb",
   "review_reasons": [],
   "schema": 1,
   "version": "0.1.3"
