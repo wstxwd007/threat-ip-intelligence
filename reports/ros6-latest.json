@@ -16,15 +16,15 @@
     "spamhaus_ipv4_addresses_covered": 15122688,
     "spamhaus_single_ip_entries": 0
   },
-  "generated_at": "2026-12-24T09:27:33+00:00",
+  "generated_at": "2026-12-25T09:33:02+00:00",
   "inputs": {
     "ros6_duplicate_rows": 0,
     "ros6_raw_count": 31021,
     "ros6_rejected_count": 0,
     "ros6_sha256": "fe457ea0496cbcd8636a70872b009cdd176aa449c206218e107b1caf5fc44283",
     "ros6_source": "ros6.com scaners.netbsd",
-    "spamhaus_ipv4_sha256": "5ec576d11c565fb100e0baea5235045cdc934e0f100a684fe2951d207ee89dce",
-    "spamhaus_published_at": "2026-12-23T09:58:45+00:00"
+    "spamhaus_ipv4_sha256": "77cbb6184cf2a02621f855ad1b83c9957cf8730641ae3407d8c6ec2ee3b1b150",
+    "spamhaus_published_at": "2026-12-24T10:22:45+00:00"
   },
   "mode": "AUDIT_ONLY_NO_PUBLIC_ROS6_IPS",
   "notes": [
