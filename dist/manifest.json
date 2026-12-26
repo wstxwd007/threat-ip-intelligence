@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T10:31:23+00:00",
+  "generated_at": "2026-12-26T09:57:58+00:00",
   "ipv4_count": 1767,
   "ipv4_file": "ipv4.txt",
-  "ipv4_sha256": "ee152897a2fca8bd309d6765e52bcb243bd41d5ba7965e85d93ad6cee04fecff",
+  "ipv4_sha256": "851b2f3076eab3db23fbf2392f962c9b7c5e4922fb2dce9bab9fc0b48f79a53f",
   "policy": "exact-set-no-expansion; private/special ranges excluded",
   "project": "threat-ip-intelligence",
   "schema": 1,
@@ -14,7 +14,7 @@
       "name": "Spamhaus DROP IPv4",
       "raw_count": 1769,
       "rejected_count": 0,
-      "sha256_source": "1beaf87553d61b5f92c6fc6f767c866cdec47b093bdcfd9cd0f10bad8d73ec16",
+      "sha256_source": "b141cf7eedf2592c0256b6aad73a873293f8b490d322eee1cc6ae1d69e33d1a3",
       "valid_count": 1767
     }
   ]
